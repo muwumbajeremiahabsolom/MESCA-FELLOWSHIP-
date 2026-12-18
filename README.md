@@ -1,0 +1,2 @@
+# MESCA-FELLOWSHIP-
+Isaiah 54:14
